@@ -5,6 +5,8 @@ spec:
     spec:
       containers:
         - env:
+            - name: IPV4_ONLY
+              value: "true"
             - name: APPRISE_DEFAULT_THEME
               value: "dark"
             - name: APPRISE_WORKER_COUNT
