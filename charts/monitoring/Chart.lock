@@ -4,12 +4,12 @@ dependencies:
   version: 94.4.1
 - name: prometheus-smartctl-exporter
   repository: oci://ghcr.io/prometheus-community/charts
-  version: 0.19.3
+  version: 0.20.1
 - name: file-exporter
   repository: ""
   version: 0.1.0
 - name: common
   repository: oci://ghcr.io/egvimo/charts
   version: 0.1.5
-digest: sha256:c88d1748509f8d710e0245428ea474ec3c4d183d8eeee82c8c715196ebce3074
-generated: "2026-12-03T10:38:24.618284173Z"
+digest: sha256:032bc1c6b8486f9cc9cda6e0524201efb2905a61fd9aa530c17576235ca73212
+generated: "2026-12-03T21:43:46.002902433Z"
