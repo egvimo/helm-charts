@@ -1,7 +1,7 @@
 dependencies:
 - name: kube-prometheus-stack
   repository: oci://ghcr.io/prometheus-community/charts
-  version: 94.6.0
+  version: 94.7.1
 - name: prometheus-smartctl-exporter
   repository: oci://ghcr.io/prometheus-community/charts
   version: 0.20.1
@@ -11,5 +11,5 @@ dependencies:
 - name: common
   repository: oci://ghcr.io/egvimo/charts
   version: 0.1.5
-digest: sha256:3fcc4faaea1824a94c0e008a85ffcd56a3565e2c1572a6890db75664f936e941
-generated: "2026-12-08T17:09:48.889105179Z"
+digest: sha256:4674f543ec572bf7d7c41a73e048148a646585fe2482facf84d837215ea94749
+generated: "2026-12-10T08:01:49.42329783Z"
