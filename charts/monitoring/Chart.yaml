@@ -4,7 +4,7 @@ type: application
 version: 0.1.37
 dependencies:
   - name: kube-prometheus-stack
-    version: "94.7.1"
+    version: "95.0.0"
     repository: oci://ghcr.io/prometheus-community/charts
   - name: prometheus-smartctl-exporter
     version: "0.20.1"
