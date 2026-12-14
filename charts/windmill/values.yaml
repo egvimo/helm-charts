@@ -32,10 +32,9 @@ windmill:
             key: password
 
     workerGroups:
-      - name: "default"
-        controller: "Deployment"
+      default:
         replicas: 1
-        privileged: false
+        privileged: true
         podSecurityContext:
           runAsNonRoot: true
           runAsUser: 11319
@@ -43,11 +42,6 @@ windmill:
           fsGroup: 11319
           seccompProfile:
             type: RuntimeDefault
-        containerSecurityContext:
-          capabilities:
-            drop:
-              - ALL
-          privileged: true
         resources:
           limits:
             memory: "2Gi"
@@ -59,20 +53,13 @@ windmill:
               secretKeyRef:
                 name: windmill
                 key: password
-        mode: "worker"
-        exposeHostDocker: false
-      - name: "custom"
-        controller: "Deployment"
+
+      custom:
         replicas: 1
-        privileged: false
+        privileged: true
         podSecurityContext:
           seccompProfile:
             type: RuntimeDefault
-        containerSecurityContext:
-          capabilities:
-            drop:
-              - ALL
-          privileged: true
         resources:
           limits:
             memory: "2Gi"
@@ -88,10 +75,8 @@ windmill:
             value: "apt-get update\napt-get install -y postgresql-common\n/usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y\napt-get install -y postgresql-client-18"
           - name: "WORKER_TAGS"
             value: "bun,deno,python3,bash,dependency,flow,hub,psql,pg_dump,other"
-        mode: "worker"
-        exposeHostDocker: false
-      - name: "native"
-        controller: "Deployment"
+
+      native:
         replicas: 1
         privileged: false
         podSecurityContext:
@@ -120,8 +105,6 @@ windmill:
               secretKeyRef:
                 name: windmill
                 key: password
-        mode: "worker"
-        exposeHostDocker: false
 
     windmillExtra:
       podSecurityContext:
