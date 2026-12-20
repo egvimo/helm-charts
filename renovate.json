@@ -4,6 +4,17 @@
     "customManagers": [
         {
             "customType": "regex",
+            "description": "Helm version used in chart workflow",
+            "managerFilePatterns": ["/^\\.github/workflows/lint-test\\.yml$/"],
+            "matchStrings": [
+                "uses:\\s*azure/setup-helm@v[\\w.+-]+\\s+with:\\s+version:\\s*(?<currentValue>v?\\d+\\.\\d+\\.\\d+)"
+            ],
+            "depNameTemplate": "helm/helm",
+            "datasourceTemplate": "github-releases",
+            "versioningTemplate": "semver"
+        },
+        {
+            "customType": "regex",
             "description": "Chart.yaml appVersion as image tag",
             "managerFilePatterns": ["/(^|/)Chart\\.yaml$/"],
             "matchStrings": [
