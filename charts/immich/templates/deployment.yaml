@@ -51,6 +51,8 @@ spec:
               mountPath: /config
             - name: cache
               mountPath: /cache
+            - name: tmp
+              mountPath: /tmp
             {{- range .Values.extraVolumes }}
             - name: {{ .name }}
               mountPath: {{ .mountPath }}
@@ -62,6 +64,8 @@ spec:
           configMap:
             name: {{ include "common.fullname" . }}
         - name: cache
+          emptyDir: {}
+        - name: tmp
           emptyDir: {}
         {{- range .Values.extraVolumes }}
         - name: {{ .name }}
