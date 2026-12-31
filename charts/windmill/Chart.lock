@@ -1,6 +1,6 @@
 dependencies:
 - name: windmill
   repository: https://windmill-labs.github.io/windmill-helm-charts/
-  version: 4.0.374
-digest: sha256:daf506aa4215701de93484a55aee858acc1fe83bc4e613298da16d8a63b790b3
-generated: "2026-12-20T18:19:16.886277078Z"
+  version: 4.0.381
+digest: sha256:13a1f88194bfda0b8f09af3c3f93093c2d3f0006ec747b2b35fe6afc5959d1af
+generated: "2026-12-31T13:01:31.114272202Z"
