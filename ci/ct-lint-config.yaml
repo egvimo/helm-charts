@@ -7,5 +7,4 @@ chart-repos:
   - cnpg=https://cloudnative-pg.github.io/charts/
   - longhorn=https://charts.longhorn.io
   - valkey=https://valkey.io/valkey-helm/
-  - windmill=https://windmill-labs.github.io/windmill-helm-charts/
 validate-maintainers: false
